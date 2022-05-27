@@ -7,4 +7,13 @@ A los subprocesos también se conocen como procesos ligeros, donde la idea es lo
 ![](https://jarroba.com/wp-content/uploads/2014/05/Threads_Un_unico_hilo.png)
 
 # 1.2) Actor Model 
-## ****
+## **¿Qué es un Actor Model?**
+Actor Model es un modelo conceptual de computación concurrente que apareció en 1973, El cual define un conjunto de pautas generales sobre cómo los componentes del sistema deben interactuar en un entorno informático concurrente. 
+
+Un actor en el modelo de actor es una unidad básica de computación que puede realizar las siguientes operaciones. 
+* Crear otro actor
+* Enviar un mensaje 
+* Especificar cómo manejar el siguiente mensaje
+
+![](https://miro.medium.com/max/1400/1*A76nsnCTxuq1wdByXyCh8g.jpeg)
+### Las implementaciones más conocidas del modelo actor son Akka y Erlang.
