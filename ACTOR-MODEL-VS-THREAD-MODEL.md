@@ -15,9 +15,31 @@ Un actor en el modelo de actor es una unidad básica de computación que puede r
 * Enviar un mensaje 
 * Especificar cómo manejar el siguiente mensaje
 
-![](https://miro.medium.com/max/1400/1*A76nsnCTxuq1wdByXyCh8g.jpeg)
+<img src="https://miro.medium.com/max/1400/1*A76nsnCTxuq1wdByXyCh8g.jpeg" height="500px" width="600px"/> 
+
+### Pros y Contras de Actor Model:
+**Pros:**
+* Es fácil de escalar
+* Tolerancia a las fallas
+* Distribución geográfica
+* Podemos evitar muchos problemas de concurrencia
+
+**Contra:**
+* Cuando se comparte el estado, los actores son susceptibles a interbloqueos y buzones de correo
+
+
 ### Las implementaciones más conocidas del modelo actor son Akka y Erlang.
 
 ### **2.2)¿Qué es un Actor Akka?**
 
 Akka está escrito en Scala, con enlaces de lenguaje proporcionados tanto para Scala como para Java, donde el enfoque de Akka para el manejo de la concurrencia se basa en el Actor Model.
+
+<img src="https://banner2.cleanpng.com/20180602/wqw/kisspng-akka-play-framework-actor-model-reactive-programmi-program-logo-5b129ea0af5822.8102374715279469127182.jpg" height="50px" width="150px"/> 
+
+### **2.3)¿Qué es un Actor Erlang?**
+
+Erlang es un lenguaje y plataforma diseñado por Ericsson, cuyo alcance es soportar computación distribuida, en tiempo real y tolerante a fallas.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Erlang_logo.png" height="50px" width="150px"/> 
+
+
